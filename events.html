@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Events and workshops by the Robotics Club at GEC West Champaran.">
+    <title>Events & Workshops | Robotics Club – GEC West Champaran</title>
+     <link rel="icon" type="image/png" 
+     href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="nav-logo"><span class="icon"><i class="fas fa-robot"></i></span> RoboClub</a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="achievements.html">Achievements</a>
+                <a href="coordinators.html">Team</a><a href="events.html">Events</a><a href="contact.html">Contact</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle"
+                aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="hero-bg"></div>
+        <div class="particles"><span
+                style="left:15%;top:25%"></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="container">
+            <!-- <h1>Events & <span class="gradient-text">Workshops</span></h1>
+            <p>Hands-on learning sessions, competitions, and innovation showcases.</p> -->
+        </div>
+    </section>
+
+    <!-- EVENT PHOTO SHOWCASE -->
+    <style>
+        .event-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .event-gallery .gallery-item {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            border: 2px solid transparent;
+            background-image: linear-gradient(var(--clr-card), var(--clr-card)), linear-gradient(135deg, #6366f1, #8b5cf6, #a78bfa);
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, .3);
+            transition: transform .35s ease, box-shadow .35s ease;
+            cursor: pointer;
+        }
+
+        .event-gallery .gallery-item:hover {
+            transform: translateY(-6px) scale(1.03);
+            box-shadow: 0 12px 40px rgba(99, 102, 241, .3), 0 8px 32px rgba(0, 0, 0, .4);
+        }
+
+        .event-gallery .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform .5s ease;
+        }
+
+        .event-gallery .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .event-gallery .gallery-item .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1.2rem 1.4rem;
+            background: linear-gradient(to top, rgba(11, 14, 23, .92) 40%, transparent);
+            transform: translateY(100%);
+            transition: transform .35s ease;
+        }
+
+        .event-gallery .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-overlay h4 {
+            font-family: var(--ff-heading);
+            font-size: .95rem;
+            font-weight: 700;
+            color: #fff;
+            margin: 0 0 .25rem;
+        }
+
+        .gallery-overlay p {
+            color: rgba(255, 255, 255, .7);
+            font-size: .82rem;
+            margin: 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width:768px) {
+            .event-gallery {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+
+            .event-gallery .gallery-item .gallery-overlay {
+                transform: translateY(0);
+                padding: .8rem 1rem;
+            }
+        }
+
+        @media (max-width:480px) {
+            .event-gallery {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+            }
+        }
+    </style>
+    <section class="section">
+        <div class="container">
+            <!-- <h2 class="section-title reveal">Events & <span class="gradient-text">Workshops</span></h2> -->
+            <!-- <p class="section-sub reveal">A glimpse of our makers in action — building, learning, and innovating
+                together.</p> -->
+
+            <div class="event-gallery">
+                <!-- Row 1 -->
+                <div class="gallery-item reveal">
+                    <img src="images/induction-program.jpg"
+                        alt="Club induction program with students seated in a classroom">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-users" style="margin-right:.4rem;color:var(--clr-accent)"></i> Induction
+                            Program</h4>
+                        <p>Welcoming new members to the world of robotics & innovation.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="images/group-discussion.jpg" alt="Students engaged in group discussion around a table">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-comments" style="margin-right:.4rem;color:#10b981"></i> Group
+                            Discussion</h4>
+                        <p>Interactive discussion sessions led by coordinators.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="images/workshop-session.jpg" alt="Large workshop session with students seated in rows">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-chalkboard-teacher" style="margin-right:.4rem;color:#f59e0b"></i>
+                            Workshop Session</h4>
+                        <p>Students diving deep into embedded systems and hardware.</p>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="gallery-item reveal">
+                    <img src="images/written-test.jpg" alt="Students taking a written assessment during an event">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-pen-fancy" style="margin-right:.4rem;color:#ef4444"></i> Written
+                            Assessment</h4>
+                        <p>Quizzes and written rounds during tech events.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="images/workshop-discussion.jpg"
+                        alt="Small group of students having an intense discussion">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-lightbulb" style="margin-right:.4rem;color:#8b5cf6"></i> Brainstorming
+                            Session</h4>
+                        <p>Team members brainstorming project ideas together.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="images/robotics-lab-session.jpg"
+                        alt="Students attending a session in the Robotics Lab with whiteboard">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-robot" style="margin-right:.4rem;color:#06b6d4"></i> Robotics Lab</h4>
+                        <p>Hands-on learning sessions in the Robotics Lab.</p>
+                    </div>
+                </div>
+
+                 <!-- Row 3 -->
+
+                <div class="gallery-item reveal">
+                    <img src="images/waquarsirsesion.jpeg"
+                        alt="Students attending IOT workshop session in the Robotics Lab ">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-robot" style="margin-right:.4rem;color:#06b6d4"></i> IOT workshop session</h4>
+                        <p>Students attending IOT workshop session in the Robotics Lab.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="images/handson.jpeg"
+                        alt="Students doing hands on practice and Mini Project Demonstration & Valedictory in IOT workshop">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-robot" style="margin-right:.4rem;color:#06b6d4"></i> Hands-on IOT learning</h4>
+                        <p>Students doing hands on practice and Mini Project Demonstration & Valedictory in IOT workshop.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="images/rafiquesir.jpeg"
+                        alt="Students learning A l& ML applications in robotics; Intelligent decision- making systems; Embedded Al overview; Case studies in IOT workshop">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-robot" style="margin-right:.4rem;color:#06b6d4"></i> Session about AI & ML </h4>
+                        <p>Students learning A l& ML applications in robotics; Intelligent decision- making systems; Embedded Al overview; Case studies in IOT workshop.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="images/pritimamsession.jpeg"
+                        alt="Students doing hands on practice and Mini Project Demonstration & Valedictory in IOT workshop">
+                    <div class="gallery-overlay">
+                        <h4><i class="fas fa-robot" style="margin-right:.4rem;color:#06b6d4"></i> Learning of Tinkercad software</h4>
+                        <p>Students learning about Tinkercad Simulation and about sensors and analog concepts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UPCOMING EVENTS -->
+    <section class="section" style="padding-top:0">
+        <div class="container">
+            <h2 class="section-title reveal">Upcoming <span class="gradient-text">Events</span></h2>
+            <p class="section-sub reveal">Register early — limited seats for hands-on sessions!</p>
+            <div class="grid-3">
+                <div class="card reveal">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem">
+                        <span class="badge"><i class="fas fa-calendar-alt"></i> Mar 2026</span>
+                        <span class="badge"
+                            style="background:rgba(16,185,129,.12);color:#10b981;border-color:rgba(16,185,129,.25)"><i
+                                class="fas fa-circle"></i> Open</span>
+                    </div>
+                    <div class="card-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>Arduino Bootcamp</h3>
+                    <p>2-day intensive covering sensors, actuators, and building your first autonomous bot.</p>
+                    <ul style="margin-top:1rem;color:var(--clr-text-dim);font-size:.9rem">
+                        <li><i class="fas fa-clock" style="color:var(--clr-accent);margin-right:.4rem"></i> 2 Days</li>
+                        <li><i class="fas fa-users" style="color:var(--clr-accent);margin-right:.4rem"></i> 40 Seats
+                        </li>
+                        <li><i class="fas fa-map-marker-alt" style="color:var(--clr-accent);margin-right:.4rem"></i>
+                            Room 13</li>
+                    </ul>
+                </div>
+                <div class="card reveal">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem">
+                        <span class="badge"><i class="fas fa-calendar-alt"></i> Apr 2026</span>
+                        <span class="badge"
+                            style="background:rgba(16,185,129,.12);color:#10b981;border-color:rgba(16,185,129,.25)"><i
+                                class="fas fa-circle"></i> Open</span>
+                    </div>
+                    <div class="card-icon"><i class="fas fa-gamepad"></i></div>
+                    <h3>RoboWars 2.0</h3>
+                    <p>Inter-college combat robotics competition — design your battle bot and compete for glory.</p>
+                    <ul style="margin-top:1rem;color:var(--clr-text-dim);font-size:.9rem">
+                        <li><i class="fas fa-clock" style="color:var(--clr-accent);margin-right:.4rem"></i> 1 Day</li>
+                        <li><i class="fas fa-users" style="color:var(--clr-accent);margin-right:.4rem"></i> 20 Teams
+                        </li>
+                        <li><i class="fas fa-map-marker-alt" style="color:var(--clr-accent);margin-right:.4rem"></i>
+                            College Ground</li>
+                    </ul>
+                </div>
+                <div class="card reveal">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem">
+                        <span class="badge"><i class="fas fa-calendar-alt"></i> May 2026</span>
+                        <span class="badge"
+                            style="background:rgba(245,158,11,.12);color:#f59e0b;border-color:rgba(245,158,11,.25)"><i
+                                class="fas fa-hourglass-half"></i> Soon</span>
+                    </div>
+                    <div class="card-icon"><i class="fas fa-wifi"></i></div>
+                    <h3>IoT Workshop</h3>
+                    <p>Connect devices to the cloud using ESP32 — build smart sensors and home automation prototypes.
+                    </p>
+                    <ul style="margin-top:1rem;color:var(--clr-text-dim);font-size:.9rem">
+                        <li><i class="fas fa-clock" style="color:var(--clr-accent);margin-right:.4rem"></i> 3 Days</li>
+                        <li><i class="fas fa-users" style="color:var(--clr-accent);margin-right:.4rem"></i> 30 Seats
+                        </li>
+                        <li><i class="fas fa-map-marker-alt" style="color:var(--clr-accent);margin-right:.4rem"></i>
+                            Room 13</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLANNED EVENTS -->
+    <section class="section" style="padding-top:0">
+        <div class="container">
+            <h2 class="section-title reveal">More <span class="gradient-text">Planned</span></h2>
+            <p class="section-sub reveal">Stay tuned — these events are being finalised.</p>
+            <div class="grid-2">
+                <div class="card reveal">
+                    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem">
+                        <div class="card-icon" style="margin-bottom:0"><i class="fas fa-print"></i></div>
+                        <div>
+                            <h3>3D Printing Workshop</h3><span class="badge"><i class="fas fa-calendar-alt"></i> Q3
+                                2026</span>
+                        </div>
+                    </div>
+                    <p>Learn CAD design with Fusion 360 and print your own robot parts.</p>
+                </div>
+                <div class="card reveal">
+                    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem">
+                        <div class="card-icon" style="margin-bottom:0"><i class="fas fa-code"></i></div>
+                        <div>
+                            <h3>Python for Robotics</h3><span class="badge"><i class="fas fa-calendar-alt"></i> Q3
+                                2026</span>
+                        </div>
+                    </div>
+                    <p>Crash course on Python for hardware control, computer vision, and simulation.</p>
+                </div>
+                <div class="card reveal">
+                    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem">
+                        <div class="card-icon" style="margin-bottom:0"><i class="fas fa-lightbulb"></i></div>
+                        <div>
+                            <h3>Innovation Hackathon</h3><span class="badge"><i class="fas fa-calendar-alt"></i> Q4
+                                2026</span>
+                        </div>
+                    </div>
+                    <p>24-hour hackathon — teams build working prototypes for real-world problems. Prizes worth ₹10k+.
+                    </p>
+                </div>
+                <div class="card reveal">
+                    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem">
+                        <div class="card-icon" style="margin-bottom:0"><i class="fas fa-helicopter"></i></div>
+                        <div>
+                            <h3>Drone Building Workshop</h3><span class="badge"><i class="fas fa-calendar-alt"></i> Q4
+                                2026</span>
+                        </div>
+                    </div>
+                    <p>Build, calibrate, and fly your own quadcopter — frame assembly, flight controllers, PID tuning.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAST EVENTS TIMELINE -->
+    <section class="section" style="padding-top:0">
+        <div class="container">
+            <h2 class="section-title reveal">Past <span class="gradient-text">Events</span></h2>
+            <p class="section-sub reveal">A look back at what we've accomplished.</p>
+            <div style="max-width:700px;margin:0 auto">
+                <div class="timeline reveal">
+                    <div class="timeline-item">
+                        <div class="date">Jan 2026</div>
+                        <h3>🔧 Intro to Embedded Systems</h3>
+                        <p>1-day session on microcontrollers, GPIO, and sensor interfacing. 35 students attended.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="date">Nov 2025</div>
+                        <h3>🤖 Line Follower Challenge</h3>
+                        <p>Intra-college mini competition — 12 teams built and raced line-following robots.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="date">Sep 2025</div>
+                        <h3>📐 PCB Design with KiCad</h3>
+                        <p>Workshop on schematic capture, PCB layout, and ordering custom motor driver boards.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="date">Jul 2025</div>
+                        <h3>🧑‍🏫 Club Orientation</h3>
+                        <p>Welcomed new students, showcased projects, and introduced the coordinator team.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer section">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4><i class="fas fa-robot"></i> RoboClub</h4>
+                    <p>Robotics Club of GEC West Champaran.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <p><a href="about.html">About</a></p>
+                    <p><a href="achievements.html">Achievements</a></p>
+                    <p><a href="coordinators.html">Team</a></p>
+                    <p><a href="events.html">Events</a></p>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+
+                     <p><i class="fas fa-map-marker-alt"></i> Room 13, Academic Block</p>
+
+                      <p><i class="fas fa-user-tie"></i> Faculty: Waquar Shahid</p>
+                    <p><i class="fas fa-phone"></i> 
+                    <a href="tel:+919973169917">+91 9973169917</a>
+                    </p>
+
+                      <p><i class="fas fa-user"></i> Co-ordinator: Rishabh Kumar Gupta</p>
+                     <p><i class="fas fa-phone"></i>
+                      <a href="tel:+917209680588">+91 7209680588</a>
+                     </p>
+                </div>
+                <div>
+                    <h4>College</h4>
+
+                      <p>🏫 Government Engineering College</p>
+                      <p>📍 West Champaran, Bihar</p>
+                      <p>🌐 <a href="https://gecwc.ac.in" target="_blank">gecwc.ac.in</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Robotics Club, GEC West Champaran</span>
+                <div class="socials"><a href="https://www.instagram.com/roboticsclubgec" target="_blank"><i class="fab fa-instagram"></i></a><a href="#"><i
+                            class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-github"></i></a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
